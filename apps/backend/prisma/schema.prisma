@@ -1,0 +1,41 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Metric {
+  id         String   @id @default(cuid())
+  tenantId   String
+  serviceId  String
+  metricType String
+  value      Float
+  unit       String
+  timestamp  DateTime
+  tags       Json?
+  createdAt  DateTime @default(now())
+
+  @@index([serviceId, metricType])
+  @@index([tenantId])
+  @@index([timestamp])
+}
+
+model Incident {
+  id               String    @id @default(cuid())
+  serviceId        String
+  serviceName      String
+  severity         String
+  title            String
+  description      String
+  rootCause        String?
+  suggestedActions Json?
+  triggeredAt      DateTime  @default(now())
+  resolvedAt       DateTime?
+  tenantId         String
+
+  @@index([tenantId])
+  @@index([serviceId])
+}
