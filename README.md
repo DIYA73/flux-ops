@@ -1,4 +1,4 @@
-# ⚡ Flux-Ops
+# Flux-Ops
 
 **AI-Powered Microservices Observability & Incident Response Platform**
 
@@ -6,7 +6,7 @@ Real-time global intelligence dashboards and AI-powered monitoring for modern mi
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Real-time WebSocket Agents** - Services ping health metrics via persistent WebSocket streams
 - **AI Anomaly Detection** - Auto-detects anomalies, suggests root causes, drafts incident reports
@@ -15,7 +15,7 @@ Real-time global intelligence dashboards and AI-powered monitoring for modern mi
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────┐      WebSocket      ┌─────────────────────────┐
@@ -38,7 +38,7 @@ Real-time global intelligence dashboards and AI-powered monitoring for modern mi
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -51,7 +51,7 @@ Real-time global intelligence dashboards and AI-powered monitoring for modern mi
 
 ---
 
-## 📦 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -85,7 +85,7 @@ pnpm build
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 flux-ops/
@@ -112,7 +112,7 @@ flux-ops/
 
 ---
 
-## 🔌 WebSocket Protocol
+## WebSocket Protocol
 
 ### Messages (Client → Server)
 
@@ -148,12 +148,12 @@ flux-ops/
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 Coming soon: Prisma schema with TimescaleDB hypertables and Row-Level Security policies.
 
 ---
 
-## 📄 License
+## License
 
 MIT
